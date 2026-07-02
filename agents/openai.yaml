@@ -1,0 +1,6 @@
+interface:
+  display_name: "任职资格标题姓名抽取"
+  short_description: "测试题批复标题姓名抽取和复核流程"
+  default_prompt: "Use $qualification-title-name-extraction to process a title-only qualification approval spreadsheet with script extraction, LLM review, and QA sampling."
+policy:
+  allow_implicit_invocation: true
